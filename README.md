@@ -2,6 +2,11 @@
   <img src="./logo/logo-large.svg" width="343" height="100" alt="Horologist logo">
 </div>
 
+🥉 ৩. horologist - ⭐ 767 stars!
+Wear OS-এর জন্য Library!
+ভাই, ঘড়িতে App বানাইতে চাইলে এইটা!
+তোমার TRTT ঘড়িতে চলবো! ⌚
+
 Horologist is a group of libraries that aim to supplement Wear OS developers with features that are
 commonly required by developers but not yet available.
 
